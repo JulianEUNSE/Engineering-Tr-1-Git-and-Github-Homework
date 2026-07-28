@@ -1,5 +1,5 @@
 import './App.css'
-import scenery from './asset/scenery.jpeg'
+import scenery from "./assets/scenery.jpeg";
 
 function App() {
   return (
